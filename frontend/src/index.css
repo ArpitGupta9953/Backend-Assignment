@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.input {
+  @apply w-full p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400;
+}
+
+.card {
+  @apply bg-white p-6 rounded-lg shadow-md;
+}
+
+.btn-blue {
+  @apply w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700 transition;
+}
+
+.btn-green {
+  @apply w-full bg-green-600 text-white py-2 rounded-md hover:bg-green-700 transition;
+}
+
+.btn-purple {
+  @apply bg-purple-600 text-white px-4 py-2 rounded-md hover:bg-purple-700 transition;
+}
+
+.btn-red {
+  @apply bg-red-500 text-white px-4 py-1 rounded hover:bg-red-600 transition;
+}
